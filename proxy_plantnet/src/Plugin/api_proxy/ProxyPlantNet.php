@@ -123,7 +123,7 @@ final class ProxyPlantNet extends HttpApiPluginBase {
     // Remove origin otherwise we get a 404 response (possibly because CORS is
     // not supported).
     $headers = Utils::caselessRemove(
-      ['Content-Type', 'content-length', 'authorization', 'origin'], $headers
+      ['Content-Type', 'content-length', 'authorization', 'origin', 'Cookie'], $headers
     );
 
     return $headers;
